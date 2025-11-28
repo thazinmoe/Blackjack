@@ -17,3 +17,12 @@ The Fullstack Developer Path aims to teach you everything you need to become a J
 - [Become a Scrimba Pro member](https://scrimba.com/pricing)
 
 Happy Coding!
+Recap
+# arrays
+# objects
+# booleans
+# if else statements
+# comparison operators
+# for loops
+# The Math object(Math.floor(), Math.random())
+# return statements
